@@ -1,0 +1,9 @@
+django
+python-dotenv
+supabase
+pdfplumber
+torch
+sentence-transformers
+groq
+django-cors-headers
+numpy
